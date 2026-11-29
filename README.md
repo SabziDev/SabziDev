@@ -45,7 +45,7 @@
       <h3><i>Backend</i></h3>
       <img title="Node.js" src="./assets/images/skills/backend/node.svg" alt="Node.js" width="60" />
       <img title="Express.js" src="./assets/images/skills/backend/expres.svg" alt="Express.js" width="60" />
-      <img title="Nest" src="./assets/images/skills/backend/nest.svg" alt="Nest" width="60" />
+      <img title="Nest.js" src="./assets/images/skills/backend/nest.svg" alt="Nest.js" width="60" />
     </div>
   </div>
 
