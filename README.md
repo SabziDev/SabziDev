@@ -31,12 +31,15 @@
       <h3><i>Frontend</i></h3>
       <img title="React" src="./assets/images/skills/frontend/react.svg" alt="React" width="60" />
       <img title="Next.js" src="./assets/images/skills/frontend/next.svg" alt="Next.js" width="60" />
+      <img title="Vue.js" src="./assets/images/skills/frontend/vue.svg" alt="Vue.js" width="60" />
+      <img title="Nuxt.js" src="./assets/images/skills/frontend/nuxt.svg" alt="Nuxt.js" width="60" />
       <!-- <img title="Leaflet" src="./assets/images/skills/frontend/leaflet.webp" alt="Leaflet" width="60"/> -->
       <img title="Tailwind" src="./assets/images/skills/frontend/tailwind.svg" alt="Tailwind" width="60" />
       <img title="PWA" src="./assets/images/skills/frontend/pwa.webp" alt="PWA" width="60"/>
       <img title="Canvas API" src="./assets/images/skills/frontend/canvas.svg" alt="Canvas API" width="55"/>
       <img title="Redux" src="./assets/images/skills/frontend/redux.svg" alt="Redux" width="60" />
       <img title="Zustand" src="./assets/images/skills/frontend/zustand.svg" alt="Zustand" width="60" />
+      <img title="Pinia" src="./assets/images/skills/frontend/pinia.svg" alt="Pinia" width="60" />
       <br />
       ___________________
       <!-- <h3><i>Backend</i></h3>
