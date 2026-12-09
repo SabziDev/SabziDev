@@ -20,7 +20,7 @@
   <div align="left">
     <h2><i>Skills</i></h2>
     <div>
-     <h3><i>Core & Tools</i></h3>
+     <h3><i>Core - Tools & DevOps</i></h3>
       <img title="JS" src="./assets/images/skills/core/js.svg" alt="JS" width="60" />
       <img title="TS" src="./assets/images/skills/core/ts.svg" alt="TS" width="60" />
       <img title="WebSocket" src="./assets/images/skills/core/websocket.svg" alt="WebSocket" width="55" />
