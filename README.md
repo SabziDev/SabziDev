@@ -51,7 +51,7 @@
       <h3><i>Databases</i></h3>
       <img title="PostgreSQL" src="./assets/images/skills/dbs/postgresql.webp" alt="PostgreSQL" width="60" />
       <img title="MySQL" src="./assets/images/skills/dbs/mysql.webp" alt="MySQL" width="60" />
-      <img title="MongoDB" src="./assets/images/skills/dbs/mongoDB.svg" alt="MongoDB" width="60" />
+      <img title="MongoDB" src="./assets/images/skills/dbs/mongodb.svg" alt="MongoDB" width="60" />
       <img title="Redis" src="./assets/images/skills/dbs/redis.svg" alt="Redis" width="60" />
       <br />
       ___________________
