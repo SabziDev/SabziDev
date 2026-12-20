@@ -26,6 +26,7 @@
       <img title="Git" src="./assets/images/skills/core/git.svg" alt="Git" width="60" />
       <img title="Deployment" src="./assets/images/skills/core/deployment.webp" alt="Deployment" width="70" />
       <img title="Docker" src="./assets/images/skills/core/docker.svg" alt="Docker" width="60" />
+      <img title="Linux" src="./assets/images/skills/core/linux.svg" alt="Linux" width="60" />
       <br />
       ___________________
       <h3><i>Frontend</i></h3>
