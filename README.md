@@ -40,7 +40,6 @@
       <img title="Canvas API" src="./assets/images/skills/frontend/canvas.svg" alt="Canvas API" width="55"/>
       <img title="Redux" src="./assets/images/skills/frontend/redux.svg" alt="Redux" width="60" />
       <img title="Zustand" src="./assets/images/skills/frontend/zustand.svg" alt="Zustand" width="60" />
-      <img title="Pinia" src="./assets/images/skills/frontend/pinia.svg" alt="Pinia" width="60" />
       <br />
       ___________________
       <h3><i>Backend</i></h3>
